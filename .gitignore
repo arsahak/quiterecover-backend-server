@@ -1,2 +1,16 @@
+# Rust build output
 /target
+
+# Environment variables (secrets: DB URI, JWT keys, etc.)
 .env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
