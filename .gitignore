@@ -1,8 +1,9 @@
 # Rust build output
 /target
 
-# Environment variables (secrets: DB URI, JWT keys, etc.)
-.env
+# Environment variables
+# NOTE: .env is committed on purpose during development (office + home).
+# Before going to production: add `.env` back here and move real secrets out of git.
 .env.*
 !.env.example
 
