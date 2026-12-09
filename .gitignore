@@ -1,5 +1,5 @@
-# Rust build output
-/target
+# Dependencies
+node_modules/
 
 # Environment variables
 # NOTE: .env is committed on purpose during development (office + home).
@@ -9,6 +9,7 @@
 
 # Logs
 *.log
+npm-debug.log*
 
 # OS / editor files
 .DS_Store

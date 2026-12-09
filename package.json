@@ -1,0 +1,38 @@
+{
+  "name": "backend-server",
+  "version": "0.1.0",
+  "description": "QuiteRecover backend server: user accounts, subscriptions and licenses.",
+  "private": true,
+  "type": "module",
+  "main": "server.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "nodemonConfig": {
+    "watch": [
+      "server.js",
+      "app.js",
+      "config",
+      "controllers",
+      "middleware",
+      "models",
+      "routes",
+      "utils",
+      ".env"
+    ],
+    "ext": "js,json"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.3",
+    "morgan": "^1.12.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
